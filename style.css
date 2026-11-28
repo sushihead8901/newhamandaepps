@@ -1,3 +1,148 @@
+/* Soft boat + EPPS colors, kid-friendly but calm */
+:root {
+  --bg: #7a9eaa;
+  --card: #f7f4ef;
+  --text: #2c3e50;
+  --accent: #c45c5c;
+  --btn: #3d6b7a;
+  --btn-hover: #2f5460;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
 body {
-  background-color: #7192ab;
+  background-color: var(--bg);
+  font-family: "Segoe UI", Verdana, Geneva, Tahoma, sans-serif;
+  color: var(--text);
+  line-height: 1.5;
+  min-height: 100vh;
+  padding: 1.5rem 1rem 2rem;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+h1 {
+  color: #fff;
+  font-size: 1.8rem;
+  background: rgba(255, 255, 255, 0.15);
+  border: 3px solid var(--accent);
+  border-radius: 16px;
+  padding: 0.6rem 1rem;
+  display: inline-block;
+  margin-bottom: 0.4rem;
+}
+
+.tagline {
+  color: #f0f7f9;
+  font-size: 0.95rem;
+}
+
+.navidad-banner {
+  background: var(--card);
+  border-radius: 18px;
+  padding: 1.4rem 1.2rem;
+  text-align: center;
+  margin: 0 auto 1.8rem;
+  max-width: 520px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  border: 2px solid #e0d8cc;
+}
+
+.navidad-banner h2 {
+  color: var(--accent);
+  margin-bottom: 0.4rem;
+  font-size: 1.35rem;
+}
+
+.navidad-banner p {
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+.order-btn {
+  display: inline-block;
+  background: var(--btn);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.7rem 1.6rem;
+  border-radius: 12px;
+  border: 3px solid #2a4a55;
+  font-size: 1.05rem;
+  transition: background 0.2s, transform 0.15s;
+}
+
+.order-btn:hover {
+  background: var(--btn-hover);
+  transform: translateY(-2px);
+}
+
+.services {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+  justify-content: center;
+  max-width: 700px;
+  margin: 0 auto 2rem;
+}
+
+.card {
+  background: var(--card);
+  border-radius: 16px;
+  padding: 1.3rem 1.2rem;
+  flex: 1 1 260px;
+  max-width: 320px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  border: 2px solid #e0d8cc;
+}
+
+.card h3 {
+  color: var(--btn);
+  margin-bottom: 0.6rem;
+  font-size: 1.15rem;
+}
+
+.card p {
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+}
+
+.card .note {
+  font-size: 0.85rem;
+  color: #5a6a75;
+  font-style: italic;
+}
+
+.cta {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.cta p {
+  color: #f0f7f9;
+  margin-bottom: 0.8rem;
+  font-size: 1.05rem;
+}
+
+footer {
+  text-align: center;
+  color: #dce8ec;
+  font-size: 0.85rem;
+  margin-top: 1rem;
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.45rem;
+  }
+  .navidad-banner h2 {
+    font-size: 1.2rem;
+  }
 }
